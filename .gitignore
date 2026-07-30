@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+*.log
+.env
+.env.local
+.DS_Store
+*.swp
+*.swo
+frontend/build/
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.packages
+frontend/pubspec.lock
+frontend/ios/Pods/
+frontend/android/.gradle/
+frontend/android/app/build/
